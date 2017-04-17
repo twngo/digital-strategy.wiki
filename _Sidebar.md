@@ -1,4 +1,4 @@
-文本內容
+[主文內容](https://github.com/twngo/digital-strategy/wiki/content)
 
 [參考資源](https://github.com/twngo/digital-strategy/wiki/reference)
 
