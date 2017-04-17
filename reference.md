@@ -7,3 +7,9 @@ the engine room [tool selection assistance](https://github.com/the-engine-room/a
 [Digital Strategy for NGOs](https://www.linkedin.com/pulse/digital-strategy-ngos-rahul-bisla)
 
 [Digital Strategy 101](https://www.slideshare.net/bud_caddell/digital-strategy-101-24081694)
+
+[nonprofit ready](http://nofrofitready.org) : 
+
+- Tactical Technology Planning Primer 
+
+- writing for the web 
