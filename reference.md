@@ -13,3 +13,6 @@ the engine room [tool selection assistance](https://github.com/the-engine-room/a
 - Tactical Technology Planning Primer 
 
 - writing for the web 
+
+### data policy 
+[Find Data in Your Organization's Everyday Activities](https://trust.guidestar.org/find-data-in-your-organizations-everyday-activities)
