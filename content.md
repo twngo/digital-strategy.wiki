@@ -1,7 +1,40 @@
-## 文本內容
+# A Digital Strategy Guide for NGOs
 
-## 數位策略規劃指引
-#### A Digital Strategy Guide for NGOs
+## 數位策略應包含的內容
+數位基礎設施 what is digital infrastructure for NGOs? 
+硬體、軟體、NGO文化與價值規範 
+
+### data policy
+對於資料數據的態度立場與處理能力，以及如何發展出盡責使用的組織文化
+
+### digital security
+資訊安全，從平等近用與個人自主的角度談起
+
+### 具體內容（應用層次）
+External
+    Website
+        Web Hosting
+        content policy / guideline  
+
+    Customer Relationship Management (CRM) / Membership Management
+        Membership
+        Fundraising
+        Communication (email、chatroom、message app、 social media、....)
+
+    Marketing & Advertising
+        Email Marketing
+        Search Engine Marketing
+        social media channel  
+
+### Internal
+    collaborative platform
+    message app 
+    Email
+    Document Storage & Sharing
+    Software 
+
+＝＝＝
+## 數位策略規劃步驟指引
 			
 ## 1 NGO進行數位策略規劃之前的準備
 
@@ -63,28 +96,14 @@ Clearly define the audiences, and what their needs and wants are
 			
 #### 進入下一階段的新策略循環   
 
-## 數位基礎設施 what is digital infrastructure for NGOs? 
-硬體、軟體、NGO文化與價值規範 
-### data policy
-### digital security
-### External
-    Website
-        Web Hosting
-        content policy / guideline  
+====
+## information tactics 數位戰法/技巧/應用技術 
+198 Methods of Nonviolent Action
+new tactics for human rights
+### NGO基本工作內容
+日常庶務營運
+募款
+草根組織/網絡連結
+專案計畫
+政策倡議 
 
-    Customer Relationship Management (CRM) / Membership Management
-        Membership
-        Fundraising
-        Communication (email、chatroom、message app、 social media、....)
-
-    Marketing & Advertising
-        Email Marketing
-        Search Engine Marketing
-        social media channel  
-
-### Internal
-    collaborative platform
-    message app 
-    Email
-    Document Storage & Sharing
-    Software 
