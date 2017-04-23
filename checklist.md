@@ -74,3 +74,7 @@ For a more comprehensive list, see our New Volunteer Recruitment Checklist.
   * 工作人員/理事會成員分派去尋找更多為組織公關推銷機會(電台, 新媒體， 地方報, 電視等等)
   * 社交網站（Facebook, Twitter, and LinkedIn）的推廣貼文排程規劃
   *  報名與實際出席名單有滙入到資料庫 (最好能利用會員管理系統軟體自動處理更新)
+
+原始資料來源
+
+[Checklist](https://www.wildapricot.com/articles/non-profit-checklist)
