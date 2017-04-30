@@ -8,6 +8,6 @@ Welcome to the digital-strategy wiki!
 
 [文本內容](https://github.com/twngo/digital-strategy/wiki/content)
 
-[參考資源](https://github.com/twngo/digital-strategy/wiki/reference)
+[參考資源](https://github.com/twngo/digital-strategy/wiki/reference) (可利用上方[issue](https://github.com/twngo/digital-strategy/issues) 自行添加建議的參考資源)
 
 [網頁使用介面構想](https://github.com/twngo/digital-strategy/wiki/website)
