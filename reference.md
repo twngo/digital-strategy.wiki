@@ -1,4 +1,6 @@
-參考資源
+### 參考資源
+
+歡迎利用上方[issue]（https://github.com/twngo/digital-strategy/issues）功能，自行添加建議的參考資源
 
 [twngo.xzy's blog](https://medium.twngo.xyz)
 
