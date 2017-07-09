@@ -1,8 +1,12 @@
 ### 社群參與行為準則
 • twngo@slack 是一個高度尊重個人言論自由與隱私的場域，但我們並不容忍任何基於性別、性傾向、身體障礙、族群、年紀、外貌身材、宗教等仇恨和歧視性言論與行為。
+
 • 請為他人多花30秒想想她/他的立場，尤其當可能涉及安全與信任求助問題。
+
 • 請保持討論風度，希望社群參與者能提供過來人經驗彼此交流協助
+
 • 可對意見提出看法，但勿作私人人身攻擊
+
 • 如發現任何人在本場域對自己或其它人有前述不當言行，或無理取鬧惡質挑釁的人身攻擊行為，建議不要助長其氣焰以及浪費個人寶貴時間精力去回應，請即協助回報給站台主持人（＠hw）處理。
 
 本行為準則參考[Internet Freedom Festival](https://internetfreedomfestival.org/wiki/index.php/Code_of_Conduct) / [Securitywithoutborders](https://github.com/securitywithoutborders/organization/blob/master/code-of-conduct.md) 社群參與規範。[Tinfoil Community Guidelines](https://tinfoil.press/t/community-guidelines/5)
