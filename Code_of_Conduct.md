@@ -14,9 +14,9 @@ https://publicslack.com/slacks/twngo/invites/new
 
 • 可對意見提出看法，但勿作私人人身攻擊
 
-• 如發現任何人在本場域對自己或其它人有前述不當言行，或無理取鬧惡質挑釁的人身攻擊行為，建議不要助長其氣焰及浪費個人寶貴時間精力回應，請即協助回報給站台主持人（＠admin）處理。
+• 如發現任何人在本場域對自己或其它人有前述不當言行，或無理取鬧惡質挑釁的人身攻擊行為，建議不要助長其氣焰及浪費個人寶貴時間精力回應，請即協助回報給站台主持人（＠admin）處理。（希望未來建立合理的輸值管理制度，目前該帳號由 @jxtsai 代管）
 
-本行為準則參考[Internet Freedom Festival](https://internetfreedomfestival.org/wiki/index.php/Code_of_Conduct) / [Securitywithoutborders](https://github.com/securitywithoutborders/organization/blob/master/code-of-conduct.md) 社群參與規範。[Tinfoil Community Guidelines](https://tinfoil.press/t/community-guidelines/5)
+本行為準則參考[Internet Freedom Festival](https://internetfreedomfestival.org/wiki/index.php/Code_of_Conduct) / [Securitywithoutborders](https://github.com/securitywithoutborders/organization/blob/master/code-of-conduct.md) 社群參與規範。[Tinfoil Community Guidelines](https://tinfoil.press/t/community-guidelines/5)。 本規則先由管理者自行代擬，若日後有需要增添修改，則需經一定社群自治程序來進行。 
 
 ### 安全提醒
 即便是付費商用版的slack，仍未支援端對端加密，換言之，不管是公開頻道、半公開或是個人之間私下直接傳訊，資料在傳輸過程中都有被攔截竄改監控的風險，故使用時務必清楚地意識此情況，若有高度敏感的訊息，切勿透過 slack 傳送交換。
