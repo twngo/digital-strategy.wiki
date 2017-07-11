@@ -4,7 +4,7 @@ https://publicslack.com/slacks/twngo/invites/new
 
 ### 社群參與行為準則
 
-• twngo@slack 希望能維持高度尊重個人言論自由與隱私的網路空間。此處不容忍任何基於性別、性傾向、身體障礙、族群、年紀、外貌身材、宗教等仇恨和歧視性言論與行為。參與者在此平台上仍保有對隱私的合理期待，此謂未經當事人明確同意，請勿擅自散播、轉錄其發言內容與可辨識連結真實身份的個資。
+• twngo@slack 希望能維持高度尊重個人言論自由與隱私的網路空間。此處不容忍任何基於性別、性傾向、身體障礙、族群、年紀、外貌身材、宗教等仇恨和歧視性言論與行為。參與者在此平台上仍保有對隱私與個人資訊自主權的合理期待，此謂未經當事人明確同意，請勿擅自散播、轉錄其發言內容與可辨識連結真實身份的個資。
 
 • 請為別人多花30秒想想她/他的立場處境，尤其當可能涉及安全與信任的求助問題。
 
@@ -12,7 +12,7 @@ https://publicslack.com/slacks/twngo/invites/new
 
 • 可對意見提出看法，但勿作私人人身攻擊
 
-• 如發現任何人在本場域對自己或其它人有前述不當言行，或無理取鬧惡質挑釁的人身攻擊行為，建議不要助長其氣焰及浪費個人寶貴時間精力回應，請即協助回報給站台主持人（＠hw）處理。
+• 如發現任何人在本場域對自己或其它人有前述不當言行，或無理取鬧惡質挑釁的人身攻擊行為，建議不要助長其氣焰及浪費個人寶貴時間精力回應，請即協助回報給站台主持人（＠admin）處理。
 
 本行為準則參考[Internet Freedom Festival](https://internetfreedomfestival.org/wiki/index.php/Code_of_Conduct) / [Securitywithoutborders](https://github.com/securitywithoutborders/organization/blob/master/code-of-conduct.md) 社群參與規範。[Tinfoil Community Guidelines](https://tinfoil.press/t/community-guidelines/5)
 
