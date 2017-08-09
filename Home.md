@@ -6,7 +6,3 @@ Welcome to the digital-strategy wiki!
 
 請自行使用本 wiki 添加編修內容
 
-
-
-https://www.btc4bux.com/?view=activation&username=a52881202&i=6eaf9d51dc238d3cf6549ac56093b994
-
